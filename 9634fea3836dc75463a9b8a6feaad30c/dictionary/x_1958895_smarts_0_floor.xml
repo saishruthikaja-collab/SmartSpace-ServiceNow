@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="96e9f6af836dc75463a9b8a6feaad35e" label="Floor" max_length="40" name="x_1958895_smarts_0_floor" type="collection">
+        <element label="Name" max_length="40" name="name" type="string"/>
+        <element label="Total Rooms" max_length="40" name="total_rooms" type="integer"/>
+        <element label="Location" max_length="40" name="location" type="string"/>
+        <element label="Description" max_length="40" name="description" type="string"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Active" max_length="40" name="active" type="boolean"/>
+    </element>
+</database>

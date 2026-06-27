@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="bdbdd67383694b5463a9b8a6feaad3bc" sys_domain="global" table="x_1958895_smarts_0_resource" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-25 05:52:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>35bdd67383694b5463a9b8a6feaad3c1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1958895_smarts_0_resource" name="x_1958895_smarts_0_resource" sys_domain="global" view="Default view">bdbdd67383694b5463a9b8a6feaad3bc</sys_ui_form>
+            <sys_ui_section caption="Resource Details" display_value="Resource Details" name="x_1958895_smarts_0_resource" sys_domain="global" view="Default view">f195fa67836dc75463a9b8a6feaad3b5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-25 05:52:45</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-25 05:52:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>3dbdd67383694b5463a9b8a6feaad3c2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1958895_smarts_0_resource" name="x_1958895_smarts_0_resource" sys_domain="global" view="Default view">bdbdd67383694b5463a9b8a6feaad3bc</sys_ui_form>
+            <sys_ui_section caption="Location Info" display_value="Location Info" name="x_1958895_smarts_0_resource" sys_domain="global" view="Default view">f5bdd67383694b5463a9b8a6feaad3bb</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-25 05:52:45</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_1958895_smarts_0_resource</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-25 05:52:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>bdbdd67383694b5463a9b8a6feaad3bc</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1958895_smarts_0_resource</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="SmartSpace" source="x_1958895_smarts_0">9634fea3836dc75463a9b8a6feaad30c</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="SmartSpace">9634fea3836dc75463a9b8a6feaad30c</sys_scope>
+            <sys_update_name>sys_ui_form_sections_bdbdd67383694b5463a9b8a6feaad3bc</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-25 05:52:45</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

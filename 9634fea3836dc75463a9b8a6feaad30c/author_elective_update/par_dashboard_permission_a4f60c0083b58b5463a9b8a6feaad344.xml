@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_permission">
+    <par_dashboard_permission action="DELETE">
+        <can_read>true</can_read>
+        <can_share>true</can_share>
+        <can_write>true</can_write>
+        <dashboard display_value="SmartSpace Dashboard">ecf60c0083b58b5463a9b8a6feaad33e</dashboard>
+        <group/>
+        <owner>true</owner>
+        <role/>
+        <sys_class_name>par_dashboard_permission</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-25 13:32:31</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>a4f60c0083b58b5463a9b8a6feaad344</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ecf60c0083b58b5463a9b8a6feaad33e</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="SmartSpace" source="x_1958895_smarts_0">9634fea3836dc75463a9b8a6feaad30c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SmartSpace">9634fea3836dc75463a9b8a6feaad30c</sys_scope>
+        <sys_update_name>par_dashboard_permission_a4f60c0083b58b5463a9b8a6feaad344</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-25 13:32:31</sys_updated_on>
+        <user display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</user>
+    </par_dashboard_permission>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="SmartSpace">9634fea3836dc75463a9b8a6feaad30c</application>
+        <file_path/>
+        <instance_id>09767edd3bd96a1cbaf6048aa4e45ac4</instance_id>
+        <instance_name>dev341352</instance_name>
+        <name>par_dashboard_permission_a4f60c0083b58b5463a9b8a6feaad344</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_permission"><par_dashboard_permission action="INSERT_OR_UPDATE"><can_read>true</can_read><can_share>true</can_share><can_write>true</can_write><dashboard display_value="SmartSpace Dashboard">ecf60c0083b58b5463a9b8a6feaad33e</dashboard><group/><owner>true</owner><role/><sys_class_name>par_dashboard_permission</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-25 13:32:31</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>a4f60c0083b58b5463a9b8a6feaad344</sys_id><sys_mod_count>0</sys_mod_count><sys_name>ecf60c0083b58b5463a9b8a6feaad33e</sys_name><sys_overrides/><sys_package display_value="SmartSpace" source="x_1958895_smarts_0">9634fea3836dc75463a9b8a6feaad30c</sys_package><sys_policy/><sys_scope display_value="SmartSpace">9634fea3836dc75463a9b8a6feaad30c</sys_scope><sys_update_name>par_dashboard_permission_a4f60c0083b58b5463a9b8a6feaad344</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-25 13:32:31</sys_updated_on><user display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</user></par_dashboard_permission></record_update>]]></payload>
+        <payload_hash>78664704</payload_hash>
+        <record_name>ecf60c0083b58b5463a9b8a6feaad33e</record_name>
+        <reverted_from/>
+        <source>5634fea3836dc75463a9b8a6feaad313</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-25 13:32:31</sys_created_on>
+        <sys_id>ecf60c0083b58b5463a9b8a6feaad37c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19efefb6fe20000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-25 13:32:31</sys_updated_on>
+        <type>PAR Dashboard Permission</type>
+        <update_guid>60f60c00b1b58b54278368d3cfffbc4a</update_guid>
+        <update_guid_history>60f60c00b1b58b54278368d3cfffbc4a:78664704</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">5f2624d483390f5463a9b8a6feaad33c</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-26 10:27:26</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_permission">par_dashboard_permission</sys_db_object>
+        <sys_id>1a47ebd710a341c69e7929caa2e8a0c1</sys_id>
+        <sys_metadata>a4f60c0083b58b5463a9b8a6feaad344</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ecf60c0083b58b5463a9b8a6feaad33e</sys_name>
+        <sys_package display_value="SmartSpace" source="x_1958895_smarts_0">9634fea3836dc75463a9b8a6feaad30c</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="SmartSpace">9634fea3836dc75463a9b8a6feaad30c</sys_scope>
+        <sys_scope_delete display_value="">1e5854c819ad44908628f2629a1dd900</sys_scope_delete>
+        <sys_update_name>par_dashboard_permission_a4f60c0083b58b5463a9b8a6feaad344</sys_update_name>
+        <sys_update_version display_value="par_dashboard_permission_a4f60c0083b58b5463a9b8a6feaad344">ecf60c0083b58b5463a9b8a6feaad37c</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-26 10:27:26</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

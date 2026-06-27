@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>false</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_1958895_smarts_0_booking</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Auto Set Booking Number</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous /*null when async*/) {
+
+    var prefix = 'BOO';
+    var gr = new GlideRecord('x_1958895_smarts_0_booking');
+    gr.orderByDesc('sys_created_on');
+    gr.setLimit(1);
+    gr.query();
+    
+    if (gr.next()) {
+        var lastNumber = gr.getValue('number');
+        var num = parseInt(lastNumber.replace(prefix, '')) + 1;
+        current.number = prefix + num.toString().padStart(4, '0');
+    } else {
+        current.number = prefix + '1001';
+    }
+
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-25 10:33:10</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>b37b933f83218b5463a9b8a6feaad32b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Auto Set Booking Number</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="SmartSpace" source="x_1958895_smarts_0">9634fea3836dc75463a9b8a6feaad30c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SmartSpace">9634fea3836dc75463a9b8a6feaad30c</sys_scope>
+        <sys_update_name>sys_script_b37b933f83218b5463a9b8a6feaad32b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-25 10:33:10</sys_updated_on>
+        <template/>
+        <when>before</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=b37b933f83218b5463a9b8a6feaad32b"/>
+</record_update>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 13:10:58</sys_created_on>
+        <sys_id>176876eb836dc75463a9b8a6feaad342</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1958895_smarts_0_booking.x_1958895_smarts_0.admin</sys_name>
+        <sys_package display_value="SmartSpace" source="x_1958895_smarts_0">9634fea3836dc75463a9b8a6feaad30c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SmartSpace">9634fea3836dc75463a9b8a6feaad30c</sys_scope>
+        <sys_security_acl display_value="x_1958895_smarts_0_booking">d36876eb836dc75463a9b8a6feaad33d</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_176876eb836dc75463a9b8a6feaad342</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 13:10:58</sys_updated_on>
+        <sys_user_role display_value="x_1958895_smarts_0.admin" name="x_1958895_smarts_0.admin">1634fea3836dc75463a9b8a6feaad34e</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

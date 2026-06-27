@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_container">
+    <sp_container action="DELETE">
+        <background_color/>
+        <background_image/>
+        <background_style>default</background_style>
+        <bootstrap_alt>false</bootstrap_alt>
+        <class_name/>
+        <container_class_name/>
+        <name>SmartSpace Home - Container 2</name>
+        <order>2</order>
+        <semantic_tag/>
+        <sp_page display_value="smartspace_home">9405fd9c83714f5463a9b8a6feaad3f8</sp_page>
+        <subheader>false</subheader>
+        <sys_class_name>sp_container</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-26 16:34:06</sys_created_on>
+        <sys_id>de1a3d1883b14f5463a9b8a6feaad387</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>SmartSpace Home - Container 2</sys_name>
+        <sys_package display_value="SmartSpace" source="x_1958895_smarts_0">9634fea3836dc75463a9b8a6feaad30c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SmartSpace">9634fea3836dc75463a9b8a6feaad30c</sys_scope>
+        <sys_update_name>sp_container_de1a3d1883b14f5463a9b8a6feaad387</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-26 16:34:06</sys_updated_on>
+        <title/>
+        <width>container</width>
+    </sp_container>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="SmartSpace">9634fea3836dc75463a9b8a6feaad30c</application>
+        <file_path/>
+        <instance_id>09767edd3bd96a1cbaf6048aa4e45ac4</instance_id>
+        <instance_name>dev341352</instance_name>
+        <name>sp_container_de1a3d1883b14f5463a9b8a6feaad387</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_container"><sp_container action="INSERT_OR_UPDATE"><background_color/><background_image/><background_style>default</background_style><bootstrap_alt>false</bootstrap_alt><class_name/><container_class_name/><name>SmartSpace Home - Container 2</name><order>2</order><semantic_tag/><sp_page display_value="smartspace_home">9405fd9c83714f5463a9b8a6feaad3f8</sp_page><subheader>false</subheader><sys_class_name>sp_container</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-26 16:34:06</sys_created_on><sys_id>de1a3d1883b14f5463a9b8a6feaad387</sys_id><sys_mod_count>0</sys_mod_count><sys_name>SmartSpace Home - Container 2</sys_name><sys_package display_value="SmartSpace" source="x_1958895_smarts_0">9634fea3836dc75463a9b8a6feaad30c</sys_package><sys_policy/><sys_scope display_value="SmartSpace">9634fea3836dc75463a9b8a6feaad30c</sys_scope><sys_update_name>sp_container_de1a3d1883b14f5463a9b8a6feaad387</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-26 16:34:06</sys_updated_on><title/><width>container</width></sp_container></record_update>]]></payload>
+        <payload_hash>1926713740</payload_hash>
+        <record_name>SmartSpace Home - Container 2</record_name>
+        <reverted_from/>
+        <source>5634fea3836dc75463a9b8a6feaad313</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-26 16:34:06</sys_created_on>
+        <sys_id>521a3d1883b14f5463a9b8a6feaad38b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19f04c80a4d0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-26 16:34:06</sys_updated_on>
+        <type>Container</type>
+        <update_guid>121a3d1814b14f54ae7f4ab31708098a</update_guid>
+        <update_guid_history>121a3d1814b14f54ae7f4ab31708098a:1926713740</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="SmartSpace Home - Container 2">d46d08a083358f5463a9b8a6feaad3f9</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-27 03:17:35</sys_created_on>
+        <sys_db_object display_value="" name="sp_container">sp_container</sys_db_object>
+        <sys_id>0a8a82ef31714e008073a8920e344000</sys_id>
+        <sys_metadata>de1a3d1883b14f5463a9b8a6feaad387</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>SmartSpace Home - Container 2</sys_name>
+        <sys_package display_value="SmartSpace" source="x_1958895_smarts_0">9634fea3836dc75463a9b8a6feaad30c</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="SmartSpace">9634fea3836dc75463a9b8a6feaad30c</sys_scope>
+        <sys_scope_delete display_value="">1e5854c819ad44908628f2629a1dd900</sys_scope_delete>
+        <sys_update_name>sp_container_de1a3d1883b14f5463a9b8a6feaad387</sys_update_name>
+        <sys_update_version display_value="sp_container_de1a3d1883b14f5463a9b8a6feaad387">521a3d1883b14f5463a9b8a6feaad38b</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-27 03:17:35</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

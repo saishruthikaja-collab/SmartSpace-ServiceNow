@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_1958895_smarts_0.BookingUtils</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>BookingUtils</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var BookingUtils = Class.create();
+BookingUtils.prototype = {
+    initialize: function() {},
+    
+    checkConflict: function(resourceId, startTime, endTime, bookingId) {
+        var gr = new GlideRecord('x_1958895_smarts_0_booking');
+        gr.addQuery('resource', resourceId);
+        gr.addQuery('status', 'approved');
+        if (bookingId) {
+            gr.addQuery('sys_id', '!=', bookingId);
+        }
+        gr.addEncodedQuery('start_date_time<=' + endTime);
+        gr.addEncodedQuery('end_date_time>=' + startTime);
+        gr.query();
+        
+        if (gr.next()) {
+            return true; // conflict exists
+        }
+        return false; // no conflict
+    },
+    
+    type: 'BookingUtils'
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-25 10:35:05</sys_created_on>
+        <sys_id>fd2e177383618b5463a9b8a6feaad3f9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>BookingUtils</sys_name>
+        <sys_package display_value="SmartSpace" source="x_1958895_smarts_0">9634fea3836dc75463a9b8a6feaad30c</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="SmartSpace">9634fea3836dc75463a9b8a6feaad30c</sys_scope>
+        <sys_update_name>sys_script_include_fd2e177383618b5463a9b8a6feaad3f9</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-25 10:35:05</sys_updated_on>
+    </sys_script_include>
+</record_update>

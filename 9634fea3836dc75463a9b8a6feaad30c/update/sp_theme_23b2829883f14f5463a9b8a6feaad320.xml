@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_theme">
+    <sp_theme action="INSERT_OR_UPDATE">
+        <css_variables>--color-primary: #1a73e8;&#13;
+--color-secondary: #34a853;&#13;
+--navbar-bg: #1a73e8;&#13;
+--navbar-color: #ffffff;</css_variables>
+        <footer/>
+        <footer_fixed>true</footer_fixed>
+        <header/>
+        <matching_now_experience_theme/>
+        <name>SmartSpace Theme</name>
+        <navbar_fixed>true</navbar_fixed>
+        <sys_class_name>sp_theme</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-26 17:12:13</sys_created_on>
+        <sys_id>23b2829883f14f5463a9b8a6feaad320</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>SmartSpace Theme</sys_name>
+        <sys_package display_value="SmartSpace" source="x_1958895_smarts_0">9634fea3836dc75463a9b8a6feaad30c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SmartSpace">9634fea3836dc75463a9b8a6feaad30c</sys_scope>
+        <sys_update_name>sp_theme_23b2829883f14f5463a9b8a6feaad320</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-26 17:12:13</sys_updated_on>
+        <turn_off_scss_compilation>false</turn_off_scss_compilation>
+    </sp_theme>
+</record_update>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="1995ba67836dc75463a9b8a6feaad3c3" label="Resource" max_length="40" name="x_1958895_smarts_0_resource" type="collection">
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element choice="3" label="Type" max_length="40" name="type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Room" sequence="0" value="room"/>
+                <element inactive_on_update="false" label="Desk" sequence="1" value="desk"/>
+                <element inactive_on_update="false" label="Equipment" sequence="2" value="equipment"/>
+            </choice>
+        </element>
+        <element label="Active" max_length="40" name="active" type="boolean"/>
+        <element choice="3" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Booked" sequence="1" value="booked"/>
+                <element inactive_on_update="false" label="Available" sequence="0" value="available"/>
+                <element inactive_on_update="false" label="Maintenance" sequence="2" value="maintenance"/>
+            </choice>
+        </element>
+        <element label="Floor" max_length="32" name="floor" reference="x_1958895_smarts_0_floor" type="reference"/>
+        <element label="Description" max_length="40" name="description" type="string"/>
+        <element label="Name" max_length="40" name="name" type="string"/>
+        <element label="Capacity" max_length="40" name="capacity" type="integer"/>
+        <index name="index">
+            <element name="floor"/>
+        </index>
+    </element>
+</database>

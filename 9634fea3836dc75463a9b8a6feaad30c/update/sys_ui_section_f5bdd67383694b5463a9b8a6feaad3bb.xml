@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Location Info" section_id="f5bdd67383694b5463a9b8a6feaad3bb" sys_domain="global" table="x_1958895_smarts_0_resource" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>floor</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-25 05:52:45</sys_created_on>
+            <sys_id>35bdd67383694b5463a9b8a6feaad3d5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Location Info" display_value="Location Info" name="x_1958895_smarts_0_resource" sys_domain="global" view="Default view">f5bdd67383694b5463a9b8a6feaad3bb</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-25 05:52:45</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>description</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-25 05:52:45</sys_created_on>
+            <sys_id>b1bdd67383694b5463a9b8a6feaad3d6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Location Info" display_value="Location Info" name="x_1958895_smarts_0_resource" sys_domain="global" view="Default view">f5bdd67383694b5463a9b8a6feaad3bb</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-25 05:52:45</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>active</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-25 05:52:45</sys_created_on>
+            <sys_id>31bdd67383694b5463a9b8a6feaad3d7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Location Info" display_value="Location Info" name="x_1958895_smarts_0_resource" sys_domain="global" view="Default view">f5bdd67383694b5463a9b8a6feaad3bb</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-25 05:52:45</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Location Info</caption>
+            <header>false</header>
+            <name>x_1958895_smarts_0_resource</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-25 05:52:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>f5bdd67383694b5463a9b8a6feaad3bb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1958895_smarts_0_resource</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="SmartSpace" source="x_1958895_smarts_0">9634fea3836dc75463a9b8a6feaad30c</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="SmartSpace">9634fea3836dc75463a9b8a6feaad30c</sys_scope>
+            <sys_update_name>sys_ui_section_f5bdd67383694b5463a9b8a6feaad3bb</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-25 05:52:45</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_canvas">
+    <par_dashboard_canvas action="DELETE">
+        <dashboard display_value="SmartSpace Dashboard">ecf60c0083b58b5463a9b8a6feaad33e</dashboard>
+        <dashboard_tab display_value="New Tab 3">a8f60c0083b58b5463a9b8a6feaad38f</dashboard_tab>
+        <layout>[]</layout>
+        <sys_class_name>par_dashboard_canvas</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-25 13:32:31</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>a0f60c0083b58b5463a9b8a6feaad395</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="SmartSpace" source="x_1958895_smarts_0">9634fea3836dc75463a9b8a6feaad30c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SmartSpace">9634fea3836dc75463a9b8a6feaad30c</sys_scope>
+        <sys_update_name>par_dashboard_canvas_a0f60c0083b58b5463a9b8a6feaad395</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-25 13:32:31</sys_updated_on>
+    </par_dashboard_canvas>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="SmartSpace">9634fea3836dc75463a9b8a6feaad30c</application>
+        <file_path/>
+        <instance_id>09767edd3bd96a1cbaf6048aa4e45ac4</instance_id>
+        <instance_name>dev341352</instance_name>
+        <name>par_dashboard_canvas_a0f60c0083b58b5463a9b8a6feaad395</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_canvas"><par_dashboard_canvas action="INSERT_OR_UPDATE"><dashboard display_value="SmartSpace Dashboard">ecf60c0083b58b5463a9b8a6feaad33e</dashboard><dashboard_tab display_value="New Tab 3">a8f60c0083b58b5463a9b8a6feaad38f</dashboard_tab><layout>[]</layout><sys_class_name>par_dashboard_canvas</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-25 13:32:31</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>a0f60c0083b58b5463a9b8a6feaad395</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="SmartSpace" source="x_1958895_smarts_0">9634fea3836dc75463a9b8a6feaad30c</sys_package><sys_policy/><sys_scope display_value="SmartSpace">9634fea3836dc75463a9b8a6feaad30c</sys_scope><sys_update_name>par_dashboard_canvas_a0f60c0083b58b5463a9b8a6feaad395</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-25 13:32:31</sys_updated_on></par_dashboard_canvas></record_update>]]></payload>
+        <payload_hash>-327872074</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>5634fea3836dc75463a9b8a6feaad313</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-25 13:32:31</sys_created_on>
+        <sys_id>e0f60c0083b58b5463a9b8a6feaad398</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19efefb71250000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-25 13:32:31</sys_updated_on>
+        <type>PAR Dashboard Page Canvas</type>
+        <update_guid>a0f60c0014b58b54161e4c5341e81d97</update_guid>
+        <update_guid_history>a0f60c0014b58b54161e4c5341e81d97:-327872074</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">432624d483390f5463a9b8a6feaad314</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-26 10:27:26</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_canvas">par_dashboard_canvas</sys_db_object>
+        <sys_id>8716a42821244b5c8e6f9e6e3dd44210</sys_id>
+        <sys_metadata>a0f60c0083b58b5463a9b8a6feaad395</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="SmartSpace" source="x_1958895_smarts_0">9634fea3836dc75463a9b8a6feaad30c</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="SmartSpace">9634fea3836dc75463a9b8a6feaad30c</sys_scope>
+        <sys_scope_delete display_value="">1e5854c819ad44908628f2629a1dd900</sys_scope_delete>
+        <sys_update_name>par_dashboard_canvas_a0f60c0083b58b5463a9b8a6feaad395</sys_update_name>
+        <sys_update_version display_value="par_dashboard_canvas_a0f60c0083b58b5463a9b8a6feaad395">e0f60c0083b58b5463a9b8a6feaad398</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-26 10:27:26</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
